@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Ibrahim Saleh — Curriculum Vitae</title>
+<meta name="description" content="Curriculum vitae of Dr. Ibrahim Saleh, Professor of Islamic Studies and former Imam.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:smooth}
+:root{--navy:#1f3a5f;--paper:#fffdf8;--bg:#f3efe6;--side:#f7f1e3;--gold:#a8823f;--text:#2e3440;--mute:#5c6270;--line:#e6dfcf}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;font-size:1.125rem;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+/* toolbar */
+.bar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem clamp(1rem,4vw,2.5rem);background:rgba(243,239,230,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.who{display:flex;align-items:center;gap:.7rem;font-weight:600;color:var(--navy);font-size:1rem}
+.mono{width:40px;height:40px;border-radius:50%;border:2px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-family:'Libre Caslon Display',serif;font-size:1.05rem}
+.tools{display:flex;gap:.6rem;align-items:center}
+.tsize{display:inline-flex;border:1px solid #d6cdb8;border-radius:10px;overflow:hidden;background:#fff}
+.tsize button{border:0;background:none;padding:.5rem .8rem;font:600 1rem Inter;color:var(--mute);cursor:pointer;min-width:44px;min-height:44px}
+.tsize button:nth-child(2){font-size:1.15rem}.tsize button:nth-child(3){font-size:1.3rem}
+.tsize button[aria-pressed=true]{background:var(--navy);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font:600 1rem Inter;padding:.7rem 1.2rem;min-height:46px;border-radius:10px;border:1px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer;text-decoration:none;transition:.25s}
+.btn:hover{background:#2b4c78}
+.btn svg{width:18px;height:18px}
+/* sheet */
+.stage{padding:44px clamp(.7rem,3vw,2rem) 80px}
+.sheet{max-width:1120px;margin:0 auto;background:var(--paper);display:grid;grid-template-columns:340px minmax(0,1fr);border:1px solid var(--line);box-shadow:0 30px 70px -40px rgba(31,58,95,.35);border-radius:6px;overflow:hidden;animation:up .9s .1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.side{background:var(--side);border-right:1px solid var(--line);padding:50px 34px;position:relative}
+.side::before{content:"";position:absolute;inset:14px;border:1px solid rgba(168,130,63,.28);border-radius:4px;pointer-events:none}
+.photo{width:190px;height:190px;margin:0 auto 18px;border-radius:50%;padding:6px;background:linear-gradient(140deg,var(--gold),#e8d4a4 50%,var(--gold))}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:4px solid var(--side);display:block}
+.arname{font-family:Amiri,serif;font-size:1.7rem;color:var(--gold);text-align:center;line-height:1.4}
+.side h3{font:700 .85rem Inter;letter-spacing:.18em;text-transform:uppercase;color:var(--navy);margin:34px 0 14px;padding-bottom:8px;border-bottom:2px solid var(--gold)}
+.contact{list-style:none}
+.contact li{display:flex;gap:.75rem;align-items:flex-start;font-size:1rem;margin-bottom:.8rem;word-break:break-word}
+.contact svg{width:20px;height:20px;flex:none;color:var(--gold);margin-top:.2rem}
+.contact a{text-decoration:none;color:var(--navy);font-weight:500}
+.list{list-style:none}
+.list li{font-size:1rem;padding:.45rem 0;border-bottom:1px dashed #ddd2bb;display:flex;justify-content:space-between;gap:.6rem}
+.list li span{color:var(--mute);font-size:.92rem;text-align:right}
+/* main */
+.main{padding:54px 56px 60px}
+.kick{font:600 .85rem Inter;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:'Libre Caslon Display',serif;font-weight:400;font-size:clamp(2.6rem,5vw,4rem);line-height:1.05;color:var(--navy);margin:.4rem 0 .5rem}
+.role{font-family:'Libre Caslon Text',serif;font-style:italic;font-size:1.35rem;color:#4b5263;line-height:1.5}
+.summary{margin-top:1.2rem;font-size:1.15rem;max-width:62ch}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:1.8rem;border:1px solid var(--line);border-radius:10px;background:#fffaf0}
+.kpis div{padding:1.1rem 1rem;border-right:1px solid var(--line)}
+.kpis div:last-child{border:0}
+.kpis b{display:block;font-family:'Libre Caslon Display',serif;font-weight:400;font-size:2.2rem;color:var(--navy);line-height:1}
+.kpis span{font-size:.92rem;color:var(--mute);display:block;margin-top:.4rem;line-height:1.35}
+h2{font:700 1rem Inter;letter-spacing:.18em;text-transform:uppercase;color:var(--navy);margin:46px 0 20px;display:flex;align-items:center;gap:.8rem}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+h2 i{font-style:normal;color:var(--gold);font-family:Amiri,serif;font-size:1.4rem;letter-spacing:0;text-transform:none}
+.item{position:relative;padding-left:30px;padding-bottom:24px}
+.item::before{content:"";position:absolute;left:6px;top:12px;bottom:-2px;width:1px;background:var(--line)}
+.item:last-child::before{display:none}
+.item::after{content:"";position:absolute;left:0;top:8px;width:13px;height:13px;border-radius:50%;background:var(--paper);border:2px solid var(--gold)}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:.4rem 1rem;flex-wrap:wrap}
+.item h4{font-family:'Libre Caslon Text',serif;font-size:1.3rem;font-weight:700;color:var(--navy);line-height:1.35}
+.when{font-size:.95rem;font-weight:600;color:var(--gold);white-space:nowrap}
+.org{color:var(--mute);font-size:1.02rem;margin-bottom:.4rem}
+.item ul{padding-left:1.1rem}
+.item li{margin-bottom:.3rem;font-size:1.05rem}
+.item li::marker{color:var(--gold)}
+.books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.book{border:1px solid var(--line);border-radius:10px;padding:1.1rem 1.2rem;background:#fffaf0}
+.book b{font-family:'Libre Caslon Text',serif;font-size:1.12rem;color:var(--navy);display:block;line-height:1.35}
+.book span{font-size:.95rem;color:var(--mute);display:block;margin-top:.4rem}
+.note{font-size:1.02rem;color:var(--mute);margin-top:14px}
+.quote{margin-top:46px;background:#f6efdf;border-left:4px solid var(--gold);border-radius:6px;padding:1.5rem 1.7rem}
+.quote p{font-family:'Libre Caslon Text',serif;font-style:italic;font-size:1.2rem;color:#3d4454}
+.quote cite{display:block;font-style:normal;font-size:.98rem;color:var(--mute);margin-top:.6rem}
+.foot{text-align:center;font-size:.95rem;color:#857f70;margin-top:24px}
+@media(max-width:920px){
+  .sheet{display:flex;flex-direction:column}
+  .main{order:-1;padding:38px 24px}
+  .side{border-right:0;border-top:1px solid var(--line);padding:30px 26px}
+  .side .photo,.side .arname{display:none}
+  .mphoto{display:flex!important}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpis div:nth-child(2){border-right:0}.kpis div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .books{grid-template-columns:minmax(0,1fr)}
+}
+.mphoto{display:none;align-items:center;gap:1rem;margin-bottom:1.2rem}
+.mphoto img{width:104px;height:104px;border-radius:50%;object-fit:cover;border:3px solid var(--gold)}
+.mphoto span{font-family:Amiri,serif;font-size:1.5rem;color:var(--gold)}
+@media(max-width:600px){
+  .who .nm,.btn .lbl{display:none}
+  .btn{padding:.6rem .8rem}
+  .tsize button{padding:.4rem .55rem;min-width:40px}
+  .item{padding-left:24px}
+  .main{padding:30px 20px}
+}
+@media print{
+  @page{size:letter;margin:0}
+  .bar,.foot{display:none}body{background:#fff;font-size:15px}.stage{padding:0}
+  .sheet{box-shadow:none;border:0;max-width:none;animation:none;grid-template-columns:280px 1fr;border-radius:0}
+  .side{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .item,.book{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="bar">
+  <div class="who"><span class="mono">IS</span><span class="nm">Dr. Ibrahim Saleh</span></div>
+  <div class="tools">
+    <div class="tsize" role="group" aria-label="Text size"><button aria-pressed="true" title="Normal text">A</button><button aria-pressed="false" title="Larger text">A</button><button aria-pressed="false" title="Largest text">A</button></div>
+    <button class="btn" onclick="print()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg><span class="lbl">Download PDF</span></button>
+  </div>
+</div>
+
+<div class="stage">
+  <article class="sheet">
+    <aside class="side">
+      <div class="photo"><img src="https://images.unsplash.com/photo-1618077360395-f3068be8e001?w=420&q=75&auto=format&fit=crop" alt="Portrait of Dr. Ibrahim Saleh"></div>
+      <div class="arname">د. إبراهيم صالح</div>
+      <h3>Contact</h3>
+      <ul class="contact">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:i.saleh@example.com">i.saleh@example.com</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><a href="tel:7135550142">(713) 555-0142</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg>Hall of Humanities, Room 214<br>Lakeview University</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-8-6.5-8-12a8 8 0 0 1 16 0c0 5.5-8 12-8 12Z"/><circle cx="12" cy="10" r="3"/></svg>Houston, Texas</li>
+      </ul>
+      <h3>Areas of Expertise</h3>
+      <ul class="list">
+        <li>Quranic Studies</li><li>Islamic Ethics</li><li>Arabic Language</li><li>Islamic Jurisprudence</li><li>Interfaith Dialogue</li><li>Community Leadership</li>
+      </ul>
+      <h3>Languages</h3>
+      <ul class="list"><li>Arabic <span>Native</span></li><li>English <span>Fluent</span></li><li>French <span>Reading</span></li></ul>
+      <h3>Honors</h3>
+      <ul class="list"><li>Distinguished Teaching Award <span>2017</span></li><li>Interfaith Peace Award <span>2015</span></li><li>Ijazah in Quran Recitation <span>1984</span></li></ul>
+    </aside>
+
+    <div class="main">
+      <div class="mphoto"><img src="https://images.unsplash.com/photo-1618077360395-f3068be8e001?w=240&q=75&auto=format&fit=crop" alt="Portrait of Dr. Ibrahim Saleh"><span>د. إبراهيم صالح</span></div>
+      <div class="kick">Curriculum Vitae</div>
+      <h1>Dr. Ibrahim Saleh</h1>
+      <div class="role">Professor of Islamic Studies &amp; Arabic · Former Imam and Khateeb</div>
+      <p class="summary">A scholar and teacher with more than 35 years of experience in higher education and community service. I have taught thousands of students, written six books on Islamic thought and the Arabic language, and served my community for 23 years as Imam of the Al-Noor Islamic Center.</p>
+      <div class="kpis">
+        <div><b>35+</b><span>years of teaching</span></div>
+        <div><b>23</b><span>years as Imam</span></div>
+        <div><b>6</b><span>published books</span></div>
+        <div><b>5,000+</b><span>students taught</span></div>
+      </div>
+
+      <h2>Academic Career <i>المسيرة</i></h2>
+      <div class="item"><div class="top"><h4>Professor of Islamic Studies</h4><span class="when">2005 — Present</span></div><div class="org">Lakeview University · Department of Religious Studies</div>
+        <ul><li>Teaches Quranic Arabic, Islamic Ethics and History of Islamic Civilization.</li><li>Served as Department Chair from 2014 to 2020; launched the Arabic Language Program.</li><li>Supervised 28 master's and doctoral theses.</li></ul></div>
+      <div class="item"><div class="top"><h4>Associate Professor</h4><span class="when">1998 — 2005</span></div><div class="org">Lakeview University</div>
+        <ul><li>Founded the university's first course on Interfaith Dialogue.</li></ul></div>
+      <div class="item"><div class="top"><h4>Lecturer in Arabic Linguistics</h4><span class="when">1989 — 1998</span></div><div class="org">Cairo University · Faculty of Arts</div></div>
+
+      <h2>Religious Service <i>الإمامة</i></h2>
+      <div class="item"><div class="top"><h4>Imam and Khateeb</h4><span class="when">1995 — 2018</span></div><div class="org">Al-Noor Islamic Center · Houston, Texas</div>
+        <ul><li>Led daily prayers and delivered more than 1,000 Friday sermons in Arabic and English.</li><li>Founded the weekend Quran school, which has graduated over 600 students.</li><li>Offered family counseling and officiated marriages for the community.</li></ul></div>
+
+      <h2>Education <i>التعليم</i></h2>
+      <div class="item"><div class="top"><h4>Ph.D. in Islamic Studies</h4><span class="when">1992</span></div><div class="org">Al-Azhar University, Cairo · With highest honors</div></div>
+      <div class="item"><div class="top"><h4>M.A. in Arabic Linguistics</h4><span class="when">1987</span></div><div class="org">Cairo University</div></div>
+      <div class="item"><div class="top"><h4>B.A. in Islamic Law (Sharia)</h4><span class="when">1983</span></div><div class="org">Al-Azhar University, Cairo</div></div>
+
+      <h2>Selected Books <i>المؤلفات</i></h2>
+      <div class="books">
+        <div class="book"><b>The Ethics of Mercy in the Quran</b><span>Lakeview University Press, 2019</span></div>
+        <div class="book"><b>Friday Sermons for a New Generation</b><span>Al-Noor Press, 2016</span></div>
+        <div class="book"><b>Arabic for the Modern Learner</b><span>Academic House, 2012</span></div>
+      </div>
+      <p class="note">Plus 40 peer-reviewed research papers and three more books. Full list available on request.</p>
+
+      <div class="quote"><p>"Teaching is a trust. My goal has always been to help students understand Islam with knowledge, wisdom and gentle character."</p><cite>— Dr. Ibrahim Saleh</cite></div>
+    </div>
+  </article>
+  <p class="foot">Concept 01 · "Scholar" — sample content, to be replaced with the real details after selection</p>
+</div>
+<script>
+// Text size for easier reading (remembered across visits)
+const TS=[100,115,130];
+function setT(i){document.documentElement.style.fontSize=TS[i]+'%';localStorage.setItem('cv-text',i);document.querySelectorAll('.tsize button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))}
+document.querySelectorAll('.tsize button').forEach((b,i)=>b.onclick=()=>setT(i));
+setT(+localStorage.getItem('cv-text')||0);
+</script>
+</body>
+</html>
